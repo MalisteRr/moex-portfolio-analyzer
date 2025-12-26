@@ -1,0 +1,18 @@
+aiomoex>=2.1.2
+aiohttp>=3.8.0
+pandas>=1.5.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+openpyxl>=3.1.0
+
+# Для работы с документами
+python-docx>=1.1.0
+
+# Для парсинга новостей
+feedparser>=6.0.10
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=4.9.0
+
+# Для создания .exe файла
+pyinstaller>=6.0.0
